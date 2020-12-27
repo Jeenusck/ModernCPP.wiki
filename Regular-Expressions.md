@@ -52,3 +52,6 @@ Anchoring pattern to edges
 | X{m,} | at least m instances of X |
 | X{m,n} | between m and n  instances of X |
 
+Example C++
+-----------
+1. https://www.softwaretestinghelp.com/regex-in-cpp/
